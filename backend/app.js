@@ -98,7 +98,7 @@ app.get("/profile",authMiddleware,async (req,res)=>{
 })
 
 app.post("/resume/upload",authMiddleware,(req,res)=>{
-    // res.send("Upload resume here");
+    res.send("Upload resume here");
     
 })
 
